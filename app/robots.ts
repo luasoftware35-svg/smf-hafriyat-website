@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/constants/site";
 
-const SITE_URL = siteConfig.url;
+const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
 export default function robots(): MetadataRoute.Robots {
   return {

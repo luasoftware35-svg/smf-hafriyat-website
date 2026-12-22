@@ -2,16 +2,16 @@ import { ContactSection } from "@/components/sections/ContactSection";
 import { PageHero } from "@/components/ui/PageHero";
 import { BreadcrumbJsonLd, ContactPageJsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, pageSeoDescription } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { brand } from "@/lib/constants/brand";
 import { siteImages } from "@/lib/constants/images";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat İletişim",
-  description: pageSeoDescription(`${brand.pages.contact.description} Adres: Yeni Mah. Menderes Bulvarı No:7/A D:3, Merkezefendi, Denizli.`),
+  title: pageSeo.contact.title,
+  description: pageSeo.contact.description,
   path: "/iletisim",
   image: siteImages.contact,
-  keywords: ["denizli hafriyat iletişim", "denizli hafriyat telefon", ...localSeo.defaultKeywords],
+  keywords: ["denizli hafriyat iletişim", "denizli hafriyat telefon", "denizli keşif"],
 });
 
 export default function ContactPage() {

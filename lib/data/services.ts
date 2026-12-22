@@ -36,7 +36,11 @@ export async function getServices(includeUnpublished = false): Promise<Service[]
       return [...staticServices].sort((a, b) => a.orderIndex - b.orderIndex);
     }
 
-    return (data as DbService[]).map(mapDbService);
+    return (data as DbService[]).map((row) => {
+      const mapped = mapDbService(row);
+      const fallback = staticServices.find((service) => service.slug === mapped.slug);
+      return fallback ? { ...mapped, ...fallback, orderIndex: mapped.orderIndex } : mapped;
+    });
   } catch {
     return [...staticServices].sort((a, b) => a.orderIndex - b.orderIndex);
   }

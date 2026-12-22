@@ -1,6 +1,7 @@
 import { faqItems } from "@/lib/constants/content";
 import { services } from "@/lib/constants/services";
 import { projects } from "@/lib/constants/projects";
+import { districtPages } from "@/lib/constants/districts";
 import { contactInfo as staticContactInfo, siteConfig } from "@/lib/constants/site";
 import type { ContactInfoData } from "@/lib/data/contact-settings";
 import { siteImages } from "@/lib/constants/images";
@@ -35,7 +36,7 @@ export function FaqJsonLd({ items = faqItems }: { items?: readonly FaqJsonLdItem
 export function JsonLd({ contactInfo = staticContactInfo }: { contactInfo?: ContactInfoData }) {
   const localBusiness = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "GeneralContractor"],
+    "@type": ["Organization", "LocalBusiness", "GeneralContractor"],
     "@id": orgId,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
@@ -63,15 +64,8 @@ export function JsonLd({ contactInfo = staticContactInfo }: { contactInfo?: Cont
       },
       {
         "@type": "ContactPoint",
-        contactType: "billing support",
-        telephone: contactInfo.whatsapp,
-        areaServed: "TR",
-        availableLanguage: ["Turkish"],
-      },
-      {
-        "@type": "ContactPoint",
-        contactType: "customer support",
-        email: contactInfo.emailSecondary,
+        contactType: "customer service",
+        telephone: contactInfo.whatsapp.startsWith("+") ? contactInfo.whatsapp : `+${contactInfo.whatsapp}`,
         areaServed: "TR",
         availableLanguage: ["Turkish"],
       },
@@ -100,9 +94,10 @@ export function JsonLd({ contactInfo = staticContactInfo }: { contactInfo?: Cont
     ],
     areaServed: [
       { "@type": "City", name: "Denizli" },
-      { "@type": "AdministrativeArea", name: "Merkezefendi" },
-      { "@type": "AdministrativeArea", name: "Pamukkale" },
-      { "@type": "AdministrativeArea", name: "Honaz" },
+      ...districtPages.map((district) => ({
+        "@type": district.region === "Denizli" ? "AdministrativeArea" : "City",
+        name: district.name,
+      })),
       { "@type": "AdministrativeArea", name: "Ege Bölgesi" },
     ],
     serviceArea: {
@@ -128,12 +123,7 @@ export function JsonLd({ contactInfo = staticContactInfo }: { contactInfo?: Cont
         },
       })),
     },
-    sameAs: [
-      siteConfig.url,
-      contactInfo.instagram,
-      contactInfo.mapLink,
-      ...(process.env.NEXT_PUBLIC_GOOGLE_MAPS_REVIEW_URL ? [process.env.NEXT_PUBLIC_GOOGLE_MAPS_REVIEW_URL] : []),
-    ].filter(Boolean),
+    sameAs: [contactInfo.instagram, contactInfo.mapLink].filter(Boolean),
   };
 
   const website = {

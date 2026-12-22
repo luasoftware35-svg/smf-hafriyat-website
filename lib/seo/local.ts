@@ -7,9 +7,9 @@ export const localSeo = {
     latitude: 37.7842,
     longitude: 29.0945,
   },
-  homeTitle: "Denizli Hafriyat | Denizli Kazı ve İnşaat Hafriyat — SMF Hafriyat",
+  homeTitle: "Denizli Hafriyat ve Kazı | SMF Hafriyat",
   homeDescription:
-    "Denizli hafriyat, Denizli kazı ve inşaat hafriyat hizmeti. SMF Hafriyat — Yeni Mah. Menderes Bulvarı merkezli. Ekskavatör temel kazısı, yıkım, derin kazı, enkaz kaldırma. 1998'den beri kendi filomuzla Denizli ve Ege.",
+    "Denizli hafriyat, kazı ve yıkım: SMF Hafriyat, Merkezefendi merkezli. Temel kazısı, derin kazı, enkaz kaldırma. 1998'den beri kendi filomuzla Denizli ve Ege.",
   defaultKeywords: [
     "denizli hafriyat",
     "hafriyat denizli",

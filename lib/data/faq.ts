@@ -17,7 +17,12 @@ export async function getFaqItems(includeUnpublished = false): Promise<FaqItem[]
     if (!includeUnpublished) query = query.eq("is_published", true);
     const { data, error } = await query;
     if (error || !data?.length) return [...staticFaqItems];
-    return (data as DbFaqItem[]).map(mapDbFaq);
+    return (data as DbFaqItem[]).map((row) => {
+      const mapped = mapDbFaq(row);
+      const fallback = staticFaqItems.find((item) => item.question === mapped.question);
+      if (fallback && /12 araç|Caterpillar|Komatsu|Hitachi/.test(mapped.answer)) return fallback;
+      return mapped;
+    });
   } catch {
     return [...staticFaqItems];
   }

@@ -4,7 +4,7 @@ import { DistrictLandingLayout } from "@/components/sections/DistrictLandingLayo
 import { districtPages, getDistrictBySlug } from "@/lib/constants/districts";
 import { getServiceAreaImage } from "@/lib/constants/images";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo } from "@/lib/seo/local";
+import { getDistrictPageSeo } from "@/lib/seo/pages";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -17,11 +17,12 @@ export async function generateMetadata({ params }: Props) {
   const district = getDistrictBySlug(slug);
   if (!district) return {};
 
+  const seo = getDistrictPageSeo(slug, district.name, district.shortDescription);
   return createPageMetadata({
-    title: `${district.name} Hafriyat ve Kazı — Denizli`,
-    description: district.shortDescription,
+    title: seo.title,
+    description: seo.description,
     path: `/hizmet-bolgeleri/${slug}`,
-    keywords: [...district.keywords, ...localSeo.defaultKeywords],
+    keywords: [...district.keywords, seo.h1],
   });
 }
 

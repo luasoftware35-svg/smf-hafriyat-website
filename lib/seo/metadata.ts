@@ -15,7 +15,7 @@ type PageMetadataOptions = {
 
 function buildSocialTitle(title: string, path: string): string {
   if (path === "/") return title;
-  if (title.includes(siteConfig.name)) return title;
+  if (title.includes(siteConfig.name) || title.includes("SMF")) return title;
   return `${title} | ${siteConfig.name}`;
 }
 
@@ -33,7 +33,7 @@ export function createPageMetadata({
   const mergedKeywords = keywords ?? [...localSeo.defaultKeywords];
 
   return {
-    title: path === "/" ? { absolute: title } : title,
+    title: { absolute: socialTitle },
     description,
     keywords: mergedKeywords,
     alternates: { canonical: url },

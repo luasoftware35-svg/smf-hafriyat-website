@@ -52,7 +52,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: {
     default: localSeo.homeTitle,
-    template: "%s | SMF Hafriyat Denizli",
+    template: "%s | SMF Hafriyat",
   },
   description: localSeo.homeDescription,
   metadataBase: new URL(siteConfig.url),

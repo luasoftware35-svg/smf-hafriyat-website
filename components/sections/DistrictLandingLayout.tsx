@@ -10,6 +10,7 @@ import { ContactSection } from "@/components/sections/ContactSection";
 import type { DistrictPage } from "@/lib/constants/districts";
 import { getContactInfo } from "@/lib/data/contact-settings";
 import { buildCtaLinks } from "@/lib/contact/derive";
+import { getDistrictPageSeo } from "@/lib/seo/pages";
 
 type DistrictLandingLayoutProps = {
   district: DistrictPage;
@@ -20,12 +21,13 @@ type DistrictLandingLayoutProps = {
 export async function DistrictLandingLayout({ district, image, imageAlt }: DistrictLandingLayoutProps) {
   const contactInfo = await getContactInfo();
   const ctaLinks = buildCtaLinks(contactInfo);
+  const seo = getDistrictPageSeo(district.slug, district.name, district.shortDescription);
   return (
     <>
       <PageHero
         eyebrow={`${district.region} · ${district.name}`}
-        title={`${district.name} Hafriyat ve Kazı Hizmeti`}
-        description={district.shortDescription}
+        title={seo.h1}
+        description={seo.description}
         image={image}
         imageAlt={imageAlt}
       />
@@ -55,6 +57,13 @@ export async function DistrictLandingLayout({ district, image, imageAlt }: Distr
               <MapPin size={16} className="shrink-0 text-accent" aria-hidden="true" />
               <span>{district.districts}</span>
             </div>
+
+            <h2 className="mt-10 font-heading text-2xl text-text-primary">Nasıl teklif alınır?</h2>
+            <p className="mt-4 text-base leading-[1.8] text-text-secondary">{district.quoteNote}</p>
+            <p className="mt-3 text-base leading-[1.8] text-text-secondary">
+              Merkez ofis: {contactInfo.address.full}. Telefon: {contactInfo.phoneDisplay}. Çalışma saatleri:{" "}
+              {contactInfo.workingHours.weekdays}.
+            </p>
 
             <h2 className="mt-10 font-heading text-2xl text-text-primary">Hizmet Kapsamı</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">

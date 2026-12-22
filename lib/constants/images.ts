@@ -166,7 +166,7 @@ export const showcaseSlides = [
     alt: realAlt.havadanFilo,
     tag: "Hafriyat Operasyonları",
     title: "Temel kazısı ve büyük metraj hafriyat",
-    subtitle: "Caterpillar 320 ile günlük 400–600 m³ kapasite — dekapaj, dolgu, tesviye.",
+    subtitle: "Temel kazısı, dekapaj, dolgu ve tesviye — keşif sonrası metraj.",
   },
   {
     src: real.yuklemeDamper,
@@ -180,7 +180,7 @@ export const showcaseSlides = [
     alt: realAlt.derinSaha,
     tag: "Derin Kazı",
     title: "Fabrika temeli ve bodrum kazısı",
-    subtitle: "Komatsu PC300 ile 8 m+ derinlik — iksa koordinasyonu, günlük saha tutanağı.",
+    subtitle: "Bodrum ve fabrika temeli kazısı — iksa koordinasyonu, günlük saha tutanağı.",
   },
   {
     src: real.damperLogo,
@@ -200,8 +200,8 @@ export const showcaseSlides = [
     src: real.havadanFilo,
     alt: realAlt.havadanFilo,
     tag: "SMF Filosu",
-    title: "12 araçlık iş makinesi parkı",
-    subtitle: "Ekskavatör, damper, dozer — Denizli merkezli sevkiyat.",
+    title: "13 araçlık iş makinesi parkı",
+    subtitle: "Ekskavatör, loder ve mini kepçe — Denizli merkezli sevkiyat.",
   },
 ] as const;
 
@@ -218,8 +218,8 @@ export const midPagePromoSlides: PromoSlide[] = [
     src: real.havadanFilo,
     alt: realAlt.havadanFilo,
     tag: "Kendi Filo",
-    title: "Operatörlü ekskavatör, dozer ve damper",
-    subtitle: "12 araçlık park — taşeron yok, kepçe ve damper aynı saha ekibinde.",
+    title: "Operatörlü ekskavatör, loder ve mini kepçe",
+    subtitle: "13 araçlık park — taşeron yok, kepçe ve damper aynı saha ekibinde.",
   },
   {
     src: real.damperLogo,
@@ -321,7 +321,7 @@ export const actionSpotlights = [
     src: real.havadanFilo,
     alt: realAlt.havadanFilo,
     tag: "Filo",
-    title: "12 araçlık sigortalı makine parkı",
+    title: "13 araçlık sigortalı makine parkı",
     subtitle: "Operatörlü kiralama ve proje bazlı sevkiyat.",
     href: "/filo",
     ctaLabel: "Filoyu incele",
@@ -349,15 +349,15 @@ export const heroBanners = [
     src: real.havadanFilo,
     alt: realAlt.havadanFilo,
     tag: "Kendi Filo",
-    slogan: "Kepçe, damper, dozer — tek ekip, tek sözleşme",
-    highlight: "12 araçlık SMF filosu — Denizli sahasında operatörlü sevkiyat",
+    slogan: "Kepçe, loder, mini ekskavatör — tek ekip, tek sözleşme",
+    highlight: "13 araçlık SMF filosu — Denizli sahasında operatörlü sevkiyat",
   },
   {
     src: real.derinSaha,
     alt: realAlt.derinSaha,
     tag: "Derin Kazı",
-    slogan: "8 metreye kadar derin temel kazısı",
-    highlight: "Komatsu PC300 ile fabrika ve bodrum kazısı — iksa koordinasyonu",
+    slogan: "Bodrum ve fabrika temeli için derin kazı",
+    highlight: "Fabrika ve bodrum kazısı — iksa koordinasyonu, keşif sonrası plan",
   },
   {
     src: real.damperLogo,

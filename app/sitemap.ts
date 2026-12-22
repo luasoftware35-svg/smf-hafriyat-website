@@ -5,7 +5,7 @@ import { services } from "@/lib/constants/services";
 import { siteConfig } from "@/lib/constants/site";
 import { getProjects } from "@/lib/data/projects";
 
-const SITE_URL = siteConfig.url;
+const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
 function entry(
   path: string,
@@ -52,19 +52,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entry(`/projeler/${project.slug}`, { changeFrequency: "monthly", priority: 0.7 }),
   );
 
-  const legalPages: MetadataRoute.Sitemap = [
-    entry("/gizlilik-politikasi", { changeFrequency: "yearly", priority: 0.5 }),
-    entry("/kvkk", { changeFrequency: "yearly", priority: 0.5 }),
-    entry("/cerez-politikasi", { changeFrequency: "yearly", priority: 0.5 }),
-    entry("/kullanim-kosullari", { changeFrequency: "yearly", priority: 0.5 }),
-  ];
-
   return [
     ...corePages,
     ...seoPages,
     ...servicePages,
     ...districtLandingPages,
     ...projectPages,
-    ...legalPages,
   ];
 }

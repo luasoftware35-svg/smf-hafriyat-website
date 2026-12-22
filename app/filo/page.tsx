@@ -4,16 +4,16 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { getFleetItems } from "@/lib/data/fleet";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, pageSeoDescription } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { brand } from "@/lib/constants/brand";
 import { siteImages } from "@/lib/constants/images";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat Ekskavatör Filosu",
-  description: pageSeoDescription(brand.pages.fleet.description),
+  title: pageSeo.fleet.title,
+  description: pageSeo.fleet.description,
   path: "/filo",
   image: siteImages.fleetHero,
-  keywords: ["denizli ekskavatör kiralama", "denizli hafriyat filo", ...localSeo.defaultKeywords],
+  keywords: ["denizli ekskavatör kiralama", "denizli hafriyat filo", "denizli kepçe"],
 });
 
 export default async function FleetPage() {

@@ -8,19 +8,18 @@ import { Button } from "@/components/ui/Button";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { serviceAreas } from "@/lib/constants/content";
 import { districtPages } from "@/lib/constants/districts";
 import { getServiceAreaImage, siteImages } from "@/lib/constants/images";
 import { getContactInfo } from "@/lib/data/contact-settings";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat Hizmet Bölgeleri",
-  description:
-    "Denizli hafriyat firması SMF Hafriyat; Merkezefendi, Pamukkale, Honaz, Acıpayam ve Ege Bölgesi'nde ekskavatör hafriyat, yıkım ve kanal kazısı hizmeti sunar.",
+  title: pageSeo.areas.title,
+  description: pageSeo.areas.description,
   path: "/hizmet-bolgeleri",
   image: siteImages.areasHero,
-  keywords: ["denizli hafriyat bölgeleri", "merkezefendi hafriyat", "denizli kazı", "denizli hafriyat firması", ...localSeo.defaultKeywords],
+  keywords: ["denizli hafriyat bölgeleri", "merkezefendi hafriyat", "pamukkale hafriyat", "honaz hafriyat"],
 });
 
 function getDistrictHref(areaName: string): string {
@@ -45,7 +44,7 @@ export default async function ServiceAreasPage() {
       />
       <PageHero
         eyebrow="Hizmet Bölgeleri"
-        title="Denizli ve Ege Bölgesi'nde hafriyat hizmeti"
+        title={pageSeo.areas.h1}
         description="Denizli merkezli SMF Hafriyat; Merkezefendi, Pamukkale ve çevre ilçelerde ekskavatör hafriyat, yıkım ve enkaz kaldırma."
         image={siteImages.areasHero}
         imageAlt="Ekskavatör hafriyat sahası — SMF hizmet bölgeleri"

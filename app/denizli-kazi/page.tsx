@@ -3,7 +3,6 @@ import { SeoLandingLayout } from "@/components/sections/SeoLandingLayout";
 import { seoLandingPages } from "@/lib/constants/seo-pages";
 import { siteImages } from "@/lib/constants/images";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo } from "@/lib/seo/local";
 
 const page = seoLandingPages[0];
 
@@ -12,7 +11,7 @@ export const metadata = createPageMetadata({
   description: page.metaDescription,
   path: page.path,
   image: siteImages.areasHero,
-  keywords: [...page.keywords, ...localSeo.defaultKeywords],
+  keywords: [...page.keywords, "denizli kazı firması"],
 });
 
 export default function DenizliKaziPage() {

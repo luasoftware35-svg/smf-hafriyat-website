@@ -22,16 +22,16 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "denizli-kazi",
     path: "/denizli-kazi",
-    title: "Denizli Kazı Hizmetleri",
-    metaTitle: "Denizli Kazı | Ekskavatör Temel Kazısı — SMF Hafriyat",
+    title: "Denizli kazı, temel kazısı ve derin kazı",
+    metaTitle: "Denizli Kazı | Temel ve Derin Kazı Hizmeti",
     metaDescription:
-      "Denizli kazı hizmeti: temel kazısı, derin kazı, kanal kazısı ve altyapı hattı. SMF Hafriyat — 1998'den beri kendi ekskavatör filosu, keşif sonrası net metraj ve belgeli süreç.",
+      "Denizli kazı hizmeti: temel kazısı, derin kazı, kanal ve altyapı hattı. SMF Hafriyat 1998'den beri kendi filosuyla çalışır; keşif sonrası yazılı metraj ve teklif verir.",
     eyebrow: "Denizli Kazı",
     intro:
       "Denizli kazı ihtiyaçlarınız için SMF Hafriyat; konut temel kazısından fabrika derin kazısına, kanalizasyon hattından sanayi tesviyesine kadar operatörlü ekskavatör filosu ile hizmet verir.",
     paragraphs: [
-      "Denizli'de kazı projelerinde metraj, derinlik, zemin durumu ve makine seçimi keşif sonrası netleştirilir. Taşeronsuz modelimizle ekskavatör, mini kepçe, loder ve damper aynı saha ekibi altında koordine edilir.",
-      "Merkezefendi, Pamukkale, Honaz OSB ve Ege Bölgesi'nde müteahhit ve sanayi yatırımcıları için resmi sözleşme, İSG planı ve belgeli moloz nakliyesi ile çalışırız.",
+      "Denizli kazı işinde metraj, derinlik, zemin ve makine seçimi keşifte netleşir. Ekskavatör, mini kepçe ve loder 13 araçlık kendi filodan seçilir; damper nakliyesi aynı ekipte planlanır.",
+      "Merkezefendi, Pamukkale ve Honaz OSB başta olmak üzere Denizli'de; talep halinde Ege Bölgesi'nde sözleşme, İSG planı ve belgeli moloz nakliyesi ile çalışılır.",
       `Acil saha müdahalesi ve aynı gün keşif için ${phones.urgentLine} bize ulaşabilirsiniz.`,
     ],
     highlights: [
@@ -53,17 +53,17 @@ export const seoLandingPages: SeoLandingPage[] = [
   {
     slug: "denizli-insaat-hafriyat",
     path: "/denizli-insaat-hafriyat",
-    title: "Denizli İnşaat Hafriyat ve Kazı",
-    metaTitle: "Denizli İnşaat Hafriyat | Müteahhit Kazı Hizmeti — SMF Hafriyat",
+    title: "Denizli inşaat hafriyatı ve müteahhit kazısı",
+    metaTitle: "Denizli İnşaat Hafriyat | Müteahhit Kazı",
     metaDescription:
-      "Denizli inşaat hafriyat ve müteahhit kazı hizmeti. Konut, ticari ve sanayi projelerinde temel kazısı, hafriyat, yıkım ve enkaz kaldırma — SMF Hafriyat, 1998'den beri.",
+      "Denizli inşaat hafriyatı: konut, ticari ve sanayi projelerinde temel kazısı, yıkım ve enkaz kaldırma. SMF Hafriyat müteahhitlere keşif sonrası yazılı teklif verir.",
     eyebrow: "Denizli İnşaat",
     intro:
       "Denizli inşaat sektöründe müteahhitler, yapı firmaları ve yatırımcılar için hafriyat, temel kazısı, yıkım ve enkaz kaldırma hizmetlerini tek çatı altında sunuyoruz.",
     paragraphs: [
-      "İnşaat projelerinin başlangıç aşamasında dekapaj, temel kazısı, dolgu-tecrit ve tesviye işlerini proje takvimine uygun planlıyoruz. Metraj tutanağı ve yazılı teklif ile şeffaf süreç yürütürüz.",
-      "Konut, karma proje, fabrika ve OSB yatırımlarında yıkım, hafriyat ve moloz nakliyesini aynı saha ekibiyle koordine ederek müteahhitlerin zaman kaybını minimize ediyoruz.",
-      "150'den fazla müteahhite hizmet verdik. Ruhsat, İSG ve teslim tutanağı süreçlerinde 28 yıllık saha tecrübesi ve 12 araçlık kendi filomuzla yanınızdayız.",
+      "İnşaatın başında dekapaj, temel kazısı, dolgu ve tesviye proje takvimine göre planlanır. Metraj tutanağı ve yazılı teklif keşif sonrasında verilir.",
+      "Konut, fabrika ve OSB işlerinde yıkım, hafriyat ve moloz nakliyesi aynı saha ekibiyle yürür. Merkez ofis Merkezefendi'dedir; Denizli ilçeleri ve Ege sevkiyatı buradan koordine edilir.",
+      "150'den fazla müteahhite hizmet verdik. Ruhsat, İSG ve teslim tutanağı süreçlerinde 28 yıllık saha tecrübesi ve 13 araçlık kendi filomuzla yanınızdayız. Teklif için parsel konumu, kazı derinliği ve iş türünü iletişim formundan veya 0258 377 80 80 hattından iletebilirsiniz.",
     ],
     highlights: [
       "Müteahhit temel kazısı",
