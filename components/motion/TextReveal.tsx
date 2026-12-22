@@ -44,6 +44,7 @@ export function TextReveal({
           className="mr-[0.28em] inline-block"
         >
           {word}
+          {index < normalWords.length - 1 ? " " : ""}
         </motion.span>
       ))}
       {highlightWords.length > 0 && (
@@ -62,6 +63,7 @@ export function TextReveal({
               className="mr-[0.28em] inline-block"
             >
               {word}
+              {index < highlightWords.length - 1 ? " " : ""}
             </motion.span>
           ))}
         </span>

@@ -6,7 +6,7 @@ export const siteConfig = {
   tradeName: "SMF Hafriyat ve Nakliyat Ltd. Şti.",
   tagline: "Denizli merkezli hafriyat, yıkım ve derin kazı",
   description:
-    "SMF Hafriyat; 1998'den bu yana Yeni Mah. Menderes Bulvarı merkezli ekskavatör ile temel kazısı, yıkım, derin kazı ve enkaz kaldırma yapar. 12 araçlık kendi filomuz, taşeronsuz model.",
+    "SMF Hafriyat; 1998'den bu yana Yeni Mah. Menderes Bulvarı merkezli ekskavatör ile temel kazısı, yıkım, derin kazı ve enkaz kaldırma yapar. 13 araçlık kendi filomuz, taşeronsuz model.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.smfhafriyat.com",
   locale: "tr_TR",
   foundedYear: 1998,

@@ -13,7 +13,7 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { getServiceBySlug, getServices } from "@/lib/data/services";
 import { getServiceImage, getServiceGallery } from "@/lib/constants/images";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, serviceSeoDescription, serviceSeoTitle } from "@/lib/seo/local";
+import { getServicePageSeo } from "@/lib/seo/pages";
 import { getContactInfo } from "@/lib/data/contact-settings";
 import { buildQuoteHref } from "@/lib/utils/contact-link";
 
@@ -28,12 +28,13 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const service = await getServiceBySlug(slug);
   if (!service) return {};
+  const seo = getServicePageSeo(slug, service.title, service.shortDescription);
   return createPageMetadata({
-    title: serviceSeoTitle(service.title),
-    description: serviceSeoDescription(service.shortDescription),
+    title: seo.title,
+    description: seo.description,
     path: `/hizmetler/${slug}`,
     image: getServiceImage(slug),
-    keywords: [`denizli ${service.slug.replace(/-/g, " ")}`, "denizli hafriyat", ...localSeo.defaultKeywords],
+    keywords: [seo.h1, `denizli ${service.title.toLocaleLowerCase("tr-TR")}`, "denizli hafriyat"],
   });
 }
 
@@ -47,6 +48,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const image = getServiceImage(slug);
   const gallery = getServiceGallery(slug);
   const quoteHref = buildQuoteHref({ hizmet: slug });
+  const seo = getServicePageSeo(slug, service.title, service.shortDescription);
 
   return (
     <>
@@ -60,8 +62,8 @@ export default async function ServiceDetailPage({ params }: Props) {
       <ServiceJsonLd title={service.title} description={service.shortDescription} slug={slug} image={image} />
       <PageHero
         eyebrow="Hizmet Detayı"
-        title={serviceSeoTitle(service.title)}
-        description={serviceSeoDescription(service.shortDescription)}
+        title={seo.h1}
+        description={seo.description}
         image={image}
         imageAlt={`${service.title} — SMF Hafriyat Denizli`}
       />
@@ -117,6 +119,14 @@ export default async function ServiceDetailPage({ params }: Props) {
                 ))}
               </ul>
             </div>
+
+            <h2 className="mt-10 font-heading text-2xl text-text-primary">Nerede ve nasıl teklif alınır?</h2>
+            <p className="mt-4 text-base leading-[1.8] text-text-secondary">
+              Bu hizmet Denizli Merkezefendi merkezli planlanır; Merkezefendi, Pamukkale, Honaz ve diğer Denizli
+              ilçelerinde uygulanır. Aydın ve Muğla dahil Ege taleplerinde keşif sonrası sevkiyat ayrıca netleştirilir.
+              Teklif için parsel adresi, iş türü ve varsa kazı derinliğini iletişim formundan, {contactInfo.phoneDisplay}{" "}
+              hattından veya WhatsApp üzerinden iletin.
+            </p>
 
             <h2 className="mt-10 font-heading text-2xl text-text-primary">Hizmet Kapsamı</h2>
             <ul className="mt-4 space-y-3">

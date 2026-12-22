@@ -17,10 +17,11 @@ import { getProjects } from "@/lib/data/projects";
 import { getSiteStats } from "@/lib/data/stats";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { localSeo } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 
 export const metadata = createPageMetadata({
-  title: localSeo.homeTitle,
-  description: localSeo.homeDescription,
+  title: pageSeo.home.title,
+  description: pageSeo.home.description,
   path: "/",
   keywords: [...localSeo.defaultKeywords],
 });

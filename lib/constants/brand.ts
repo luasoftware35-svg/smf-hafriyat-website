@@ -81,27 +81,27 @@ export const brand = {
 
   pages: {
     about: {
-      title: "28 yıllık hafriyat tecrübesi",
+      title: "Denizli hafriyat firması SMF Hafriyat",
       description:
         "1998'den bu yana Denizli merkezli — kendi ekskavatör filomuz, kendi operatör kadromuz, taşeronsuz model.",
     },
     services: {
-      title: "Hafriyat, yıkım ve kazı hizmetleri",
+      title: "Denizli hafriyat, kazı ve yıkım hizmetleri",
       description:
         "10 hizmet kategorisinde operatörlü filo, ruhsat koordinasyonu ve yazılı metraj — Denizli'den Ege'ye.",
     },
     fleet: {
-      title: "Filo & Ekipman",
+      title: "Denizli hafriyat filosu ve iş makineleri",
       description:
         "13 araçlık kendi filomuz — Case, Volvo, Hyundai, Kobelco, JCB, Hidromek ve Youtop iş makineleri; bakımlı, sigortalı, operatörlü sevkiyat.",
     },
     projects: {
-      title: "Referans projelerimiz",
+      title: "Denizli hafriyat ve yıkım proje örnekleri",
       description:
         "900'ü aşkın tamamlanan saha işi — fabrika temeli, yıkım, kanal kazısı ve dolgu projeleri.",
     },
     contact: {
-      title: "Keşif ve teklif",
+      title: "Denizli hafriyat keşif ve teklif talebi",
       description:
         "Parsel konumu, kazı derinliği ve metraj bilgisi paylaşın — aynı gün saha keşfi planlayalım.",
     },

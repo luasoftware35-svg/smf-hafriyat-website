@@ -4,16 +4,16 @@ import { ImageMarquee } from "@/components/sections/ImageMarquee";
 import { BreadcrumbJsonLd, ProjectsItemListJsonLd } from "@/components/seo/JsonLd";
 import { getProjects } from "@/lib/data/projects";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, pageSeoDescription } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { brand } from "@/lib/constants/brand";
 import { siteImages } from "@/lib/constants/images";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat Projeleri",
-  description: pageSeoDescription(brand.pages.projects.description),
+  title: pageSeo.projects.title,
+  description: pageSeo.projects.description,
   path: "/projeler",
   image: siteImages.fleetHero,
-  keywords: ["denizli hafriyat projeleri", ...localSeo.defaultKeywords],
+  keywords: ["denizli hafriyat projeleri", "denizli kazı projeleri"],
 });
 
 export default async function ProjectsPage() {

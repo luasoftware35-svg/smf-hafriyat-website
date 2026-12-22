@@ -206,7 +206,7 @@ export const aboutContent = {
   vision:
     "Denizli ve Ege Bölgesi'nde hafriyat denince akla gelen, referans gösterilen bir firma olmak — aynı filo disiplini ve iş bitirme standardıyla.",
   whatWeDo:
-    "28 yıllık tecrübemizle 150'nin üzerinde firmaya hizmet verdik. Temel kazısı, yıkım, derin kazı, kanal hattı ve enkaz kaldırma işlerini 12 araçlık kendi filomuzla yürütüyoruz.",
+    "28 yıllık tecrübemizle 150'nin üzerinde firmaya hizmet verdik. Temel kazısı, yıkım, derin kazı, kanal hattı ve enkaz kaldırma işlerini 13 araçlık kendi filomuzla yürütüyoruz.",
   foundedYear: 1998,
 } as const;
 
@@ -214,7 +214,7 @@ export const whyUsItems = [
   {
     icon: "HardHat",
     title: "Kendi Filomuz",
-    description: "Taşeron yok — Caterpillar, Komatsu ve Hitachi iş makineleri doğrudan sahada, kendi operatörlerimizle.",
+    description: "Taşeron yok — Case, Volvo, Hyundai, Kobelco, JCB, Hidromek ve Youtop iş makineleri doğrudan sahada, kendi operatörlerimizle.",
   },
   {
     icon: "ShieldCheck",
@@ -299,7 +299,7 @@ export const faqItems = [
   {
     question: "Derin temel kazısı ve sanayi projelerinde çalışıyor musunuz?",
     answer:
-      "Honaz OSB ve Denizli sanayi projelerinde derin kazı, fabrika temeli ve geniş metrajlı hafriyat işlerinde referans tecrübemiz vardır. Komatsu PC300 ile 8 m+ derinlik kapasitesi.",
+      "Honaz OSB ve Denizli sanayi projelerinde derin kazı, fabrika temeli ve geniş metrajlı hafriyat işlerinde çalışıyoruz. Derinlik, zemin ve makine ihtiyacı keşif sonrası netleştirilir; yazılı teklif sunulur.",
   },
   {
     question: "İş makinesi kiralama yapıyor musunuz?",

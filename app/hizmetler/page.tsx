@@ -4,16 +4,16 @@ import { ProcessTimeline } from "@/components/sections/ProcessTimeline";
 import { CtaBanner } from "@/components/sections/CtaBanner";
 import { BreadcrumbJsonLd, ServicesItemListJsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, pageSeoDescription } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { brand } from "@/lib/constants/brand";
 import { siteImages } from "@/lib/constants/images";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat Hizmetleri",
-  description: pageSeoDescription(brand.pages.services.description),
+  title: pageSeo.services.title,
+  description: pageSeo.services.description,
   path: "/hizmetler",
   image: siteImages.hero,
-  keywords: ["denizli hafriyat hizmetleri", ...localSeo.defaultKeywords],
+  keywords: ["denizli hafriyat hizmetleri", "denizli kazı", "denizli yıkım", "denizli hafriyat"],
 });
 
 export default function ServicesPage() {

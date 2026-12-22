@@ -20,13 +20,13 @@ export const services: Service[] = [
     fullDescription:
       "Denizli ve Ege Bölgesi'nde 1998'den bu yana kendi ekskavatör filomuz ve operatör kadromuzla hafriyat, dekapaj ve temel kazısı hizmeti sunuyoruz.",
     detailParagraphs: [
-      "SMF Hafriyat olarak hafriyat işlerini kazı, dolgu ve tesviye olarak planlıyoruz. Denizli Merkezefendi merkezli 12 araçlık filomuzla fabrika, konut, sanayi ve kamu projelerinde temel kazısı, dekapaj ve saha tesviyesini kendi ekibimizle yürütüyoruz.",
-      "Keşif aşamasında parsel ölçümü, hacim hesabı (m³) ve ekskavatör ihtiyacını netleştiriyoruz. Caterpillar 320 ile günlük 400–600 m³, büyük metrajda 2 kepçe ile 800–1.200 m³ kapasite sunuyoruz.",
-      "900'ü aşkın tamamlanan projede aynı disiplini koruyoruz — tesviye edilmiş, temiz ve teslim tutanağı ile kapanan saha.",
+      "Hafriyat işleri; parseldeki toprağın kazılması, dolgu, tesviye ve sahanın inşaata hazır hale getirilmesidir. SMF Hafriyat bu işi Denizli Merkezefendi merkezli 13 araçlık kendi filosuyla, taşeron kullanmadan yürütür.",
+      "Hizmet Merkezefendi, Pamukkale, Honaz ve diğer Denizli ilçelerinde; talep halinde Aydın ve Muğla dahil Ege Bölgesi'nde planlanır. Konut, ticari yapı, sanayi ve kamu parsellerinde temel kazısı ile saha tesviyesi yapılır.",
+      "Teklif için parsel konumu, yaklaşık kazı derinliği ve iş türünü iletişim formundan, 0258 377 80 80 hattından veya WhatsApp üzerinden iletin. Keşifte hacim (m³) ve makine ihtiyacı ölçülür; yazılı metraj ve teklif paylaşılır.",
     ],
     trustPoints: [
       "1998'den bu yana Denizli ve Ege Bölgesi'nde faaliyet",
-      "12 araçlık ekskavatör, loder ve damper filosu — taşeron yok",
+      "13 araçlık ekskavatör, loder ve mini kepçe filosu — taşeron yok",
       "Ruhsat ve mevzuata uygun, belgeli hafriyat süreci",
       "Keşif sonrası yazılı metraj (m³) ve net teklif",
       "150'den fazla müteahhite hizmet — 20–30 kişilik saha ekibi",
@@ -43,9 +43,9 @@ export const services: Service[] = [
     fullDescription:
       "Kontrollü yıkım, enkaz ayrıştırma ve saha temizliğini mühendis onaylı planla, kendi filomuzla tek sözleşme altında yönetiyoruz.",
     detailParagraphs: [
-      "Yıkım çalışmalarında güvenlik ve çevreye saygı bizim için pazarlık konusu değildir. Yıkılacak yapının statik durumu değerlendirilir, kontrollü yıkım planı hazırlanır ve sahada İSG kurallarına bağlı operasyon başlatılır.",
-      "Ekskavatör ve dozer filomuzla yıkım sonrası enkaz ayrıştırma, kepçe ile yükleme ve damper nakliyesi aynı ekip tarafından koordine edilir. Komşu yapılara, trafiğe ve çevreye zarar vermeden, planlanan takvimde ilerleriz.",
-      "Belediye ruhsat süreçlerinde destek sağlıyor; yıkım bitiminde enkazı kaldırılmış, tesviye edilmiş ve inşaata hazır bir zemin teslim ediyoruz.",
+      "Yıkım çalışması; yapının kontrollü şekilde indirilmesi, enkazın ayrıştırılması ve sahanın temizlenmesidir. SMF Hafriyat yıkım öncesinde yapı durumunu değerlendirir, İSG planına bağlı operasyon yürütür.",
+      "Denizli Merkezefendi, Pamukkale ve çevre ilçelerde konut ve ticari yapı yıkımı yapılır. Aydın ve Muğla gibi Ege illerinde de keşif sonrası filo sevkiyatı planlanabilir. Enkaz yükleme ve damper nakliyesi aynı ekip tarafından koordine edilir.",
+      "Yıkım teklifi için yapı adresi, kat sayısı ve enkazın sahadan çıkıp çıkmayacağını bildirin. Form, telefon veya WhatsApp yeterlidir. Keşif sonrası yazılı teklif, sözleşme ve teslim tutanağı ile süreç kapanır.",
     ],
     trustPoints: [
       "Mühendis onaylı kontrollü yıkım planı",
@@ -66,9 +66,9 @@ export const services: Service[] = [
     fullDescription:
       "Belediye ve özel sektör altyapı projelerinde kanal, kollektör ve isale hattı kazısı için deneyimli hafriyat ekibimiz sahada.",
     detailParagraphs: [
-      "Altyapı çalışmalarında milimetrik planlama ve düzenli saha raporlaması kritik öneme sahiptir. Kanalizasyon, yağmursuyu, isale ve şebeke bağlantı hatlarında mini ekskavatör ve kepçe filomuzla kazı, kumlama yatağı hazırlığı ve geri dolgu işlemlerini yürütüyoruz.",
-      "Belediye projelerinde alt yüklenici olarak; özel sektör altyapı işlerinde ise ana yüklenici veya doğrudan işveren nezdinde çalışıyoruz. Proje mühendisliği ekipleriyle koordineli ilerleyerek hat güzergâhına uygun, güvenli kazı operasyonları gerçekleştiriyoruz.",
-      "As-built raporlama, saha fotoğraflaması ve günlük ilerleme takibi ile şeffaf bir iş ilişkisi sunuyoruz.",
+      "Altyapı çalışması; kanalizasyon, yağmursuyu, isale ve şebeke bağlantı hatları için kazı, yatak hazırlığı ve geri dolgudur. Mini ekskavatör ve kepçe, hat güzergâhına göre seçilir.",
+      "Denizli merkez ilçeleri ile Pamukkale ve Honaz hattında belediye ve özel sektör altyapı kazısı yapılır. Dar sokak ve mevcut hatlara yakın işlerde kompakt makineler kullanılır. Ege Bölgesi sevkiyatı keşif sonrası planlanır.",
+      "Teklif için hat uzunluğu, güzergâh ve varsa proje çizimini paylaşın. İletişim formu, 0258 377 80 80 veya WhatsApp üzerinden keşif talep edilebilir. Metraj ve süre yazılı teklifte yer alır.",
     ],
     trustPoints: [
       "Belediye ve özel sektör referans deneyimi",
@@ -88,16 +88,16 @@ export const services: Service[] = [
     fullDescription:
       "Bakımlı, sigortalı ve operatörlü ekskavatör filomuzla günlük veya aylık esnek kiralama — acil sevkiyat imkânı.",
     detailParagraphs: [
-      "İş makinesi kiralama hizmetimizde amacımız yalnızca makine göndermek değil; projenizin durmamasını sağlamaktır. Ekskavatör, loder, damper ve mini ekskavatör seçeneklerimizi operatörlü veya operatörsüz olarak sunuyoruz.",
-      "Filomuz düzenli bakımdan geçer; operatörlerimiz hafriyat, yıkım ve altyapı sahalarında deneyimlidir. Denizli ve çevre illere hızlı sevkiyat yaparak acil projelerinizde aynı gün makine planlayabiliyoruz.",
-      "Günlük, haftalık ve aylık kiralama seçenekleriyle bütçenize uygun, şeffaf sözleşmeli çalışıyoruz.",
+      "İş makinesi kiralama; ekskavatör, kazıcı-yükleyici, mini ekskavatör veya silindirin operatörlü olarak sahaya verilmesidir. Filo listesinde Case, Volvo, Hyundai, Kobelco, JCB, Hidromek ve Youtop makineler yer alır.",
+      "Kiralama Denizli merkezli planlanır; Merkezefendi ve çevre ilçelere sevkiyat yapılır. Aydın ve Muğla taleplerinde mesafe ve süre keşifte netleştirilir. Operatörlü çalışma esastır; süre günlük, haftalık veya aylık olabilir.",
+      "Teklif için ihtiyaç duyulan makine tipi, iş süresi ve saha adresini iletin. Form, telefon veya WhatsApp ile keşif ve müsaitlik sorulabilir. Sözleşme ve fatura ile kiralama başlar.",
     ],
     trustPoints: [
-      "Operatörlü ve operatörsüz kiralama seçenekleri",
-      "Bakımlı, sigortalı ekskavatör ve damper filosu",
+      "Operatörlü kiralama — kendi operatör kadromuz",
+      "Bakımlı, sigortalı ekskavatör ve loder filosu",
       "Denizli merkezli hızlı sevkiyat ağı",
       "Esnek süre ve faturalı sözleşme",
-      "Acil proje desteği — aynı gün makine",
+      "Acil proje desteği — müsaitliğe göre aynı gün plan",
     ],
     features: ["Operatörlü ekskavatör kiralama", "Günlük / aylık esnek süre", "Bakımlı kepçe filosu", "Acil sevkiyat", "Mini ekskavatör — dar alan"],
     orderIndex: 4,
@@ -110,16 +110,16 @@ export const services: Service[] = [
     fullDescription:
       "Bodrum, otopark ve endüstriyel tesislerde geoteknik raporlara uygun, iksa destekli derin hafriyat hizmeti.",
     detailParagraphs: [
-      "Derin kazı projelerinde güvenlik marjı ve zemin bilimi bizim için vazgeçilmezdir. Bodrum kat, otopark, fabrika temeli ve endüstriyel tesis projelerinde geoteknik etüt raporlarına uygun kazı derinliği planlanır; iksa ve drenaj gereksinimleri koordine edilir.",
-      "Derin temelli enkaz kaldırma, yan kaymayı önleyici çalışma disiplini ve günlük saha denetimi ile operasyonları yönetiyoruz. Komşu yapılara ve altyapı hatlarına zarar vermeden, kontrollü ilerliyoruz.",
-      "Denizli OSB, sanayi ve konut projelerinde tamamladığımız derin kazı referanslarımız mevcuttur. Komatsu PC300 ile 8 m+ derinlik, günlük 300–500 m³ kapasite.",
+      "Derin kazı; bodrum kat, otopark, fabrika temeli ve benzeri işlerde zemin kotunun altına inen hafriyattır. Derinlik, iksa ve drenaj ihtiyacı keşifte ve varsa geoteknik raporda netleşir.",
+      "Denizli OSB, Honaz ve merkez ilçelerdeki sanayi ile konut parsellerinde derin kazı planlanır. Komşu yapı ve mevcut altyapı hatları saha planında dikkate alınır. Filo, 13 araçlık kendi makine parkından işe göre seçilir.",
+      "Teklif için parsel adresi, istenen kazı derinliği ve varsa zemin etüdünü paylaşın. İletişim formu veya 0258 377 80 80 hattı yeterlidir. Yazılı metraj, makine planı ve süre teklifte belirtilir.",
     ],
     trustPoints: [
       "Geoteknik raporlara uygun kazı planlaması",
       "İksa destekli derin hafriyat deneyimi",
       "Komşu yapı ve altyapı güvenliği önceliği",
       "Günlük saha denetimi ve ilerleme raporu",
-      "Endüstriyel ve konut projelerinde referans",
+      "Endüstriyel ve konut projelerinde saha çalışması",
     ],
     features: ["Derin temel kazısı", "Enkaz kaldırma ve iksa", "Drenaj sistemleri", "Geoteknik uyum", "OSB ve fabrika projeleri"],
     orderIndex: 5,
@@ -132,9 +132,9 @@ export const services: Service[] = [
     fullDescription:
       "Moloz yükleme, damper nakliyesi ve lisanslı bertaraf süreçlerini mevzuata uygun, belgeli şekilde yönetiyoruz.",
     detailParagraphs: [
-      "Moloz nakliyesi hizmetimiz yıkım ve hafriyat operasyonlarının ayrılmaz parçasıdır. Ekskavatör kepçesi ile yükleme, damper kamyon filomuzla taşıma ve lisanslı bertaraf tesislerine sevk işlemlerini tek çatı altında koordine ediyoruz.",
-      "Her sefer için tartım fişi, taşıma irsaliyesi ve gerekli çevre belgeleri düzenlenir. Moloz türüne göre ayrıştırma yapılır; mevzuata aykırı döküm veya taşıma kesinlikle uygulanmaz.",
-      "Günlük sefer planı ve tonaj raporu ile proje yönetiminize şeffaf veri sunuyoruz.",
+      "Moloz nakliyesi; yıkım veya hafriyat sonrası çıkan malzemenin yüklenmesi, taşınması ve bertaraf noktasına sevkidir. Yükleme kepçe ile, taşıma damper ile yapılır.",
+      "Hizmet Denizli genelinde, özellikle Merkezefendi ve Pamukkale şantiyelerinde planlanır. Çevre il ve ilçelere nakliye mesafesi keşifte hesaplanır. Tartım fişi, irsaliye ve sözleşme ile süreç belgelenir.",
+      "Teklif için moloz türü, yaklaşık miktar, yükleme adresi ve döküm/bertaraf noktası bilgisini iletin. Form, telefon veya WhatsApp kullanılabilir. Sefer planı yazılı teklifte yer alır.",
     ],
     trustPoints: [
       "Lisanslı bertaraf tesislerine yasal taşıma",
@@ -154,9 +154,9 @@ export const services: Service[] = [
     fullDescription:
       "Kalibre edilmiş dolgu malzemelerini ocaktan temin edip ekskavatör ve damper ile doğrudan sahanıza sevk ediyoruz.",
     detailParagraphs: [
-      "Hafriyat dolgu, tesviye ve zemin hazırlığı için ihtiyaç duyduğunuz kum, çakıl ve mıcır malzemelerini güvenilir ocaklardan temin ediyoruz. Malzeme kalitesi projenizin dayanıklılığını doğrudan etkilediği için tedarik zincirimizi titizlikle yönetiyoruz.",
-      "Ekskavatör ve damper filomuzla malzemeyi doğrudan hafriyat sahanıza sevk ediyor; tesviye ve dolgu operasyonlarını aynı ekip koordine edebiliyor. Toplu siparişlerde proje bazlı fiyatlandırma sunuyoruz.",
-      "Kalite belgesi ve teslim tutanağı ile şeffaf tedarik süreci yürütüyoruz.",
+      "Kum-çakıl temini; hafriyat dolgusu, tesviye ve zemin hazırlığı için kum, çakıl ve mıcırın sahaya getirilmesidir. Malzeme, işin ihtiyacına göre ocaktan tedarik edilir.",
+      "Teslimat Denizli ve çevre ilçelerdeki şantiyelere yapılır. Dolgu ile hafriyat aynı ekip tarafından koordine edilebilir. Miktar, tane boyu ve teslim adresi teklifi belirler.",
+      "Teklif için malzeme cinsi, yaklaşık metreküp ve saha adresini yazın. İletişim formu, telefon veya WhatsApp ile sipariş ve keşif talebi alınır. Teslim tutanağı ile saha kapanışı yapılır.",
     ],
     trustPoints: [
       "Kalibre edilmiş kum, çakıl ve mıcır tedariki",
@@ -176,9 +176,9 @@ export const services: Service[] = [
     fullDescription:
       "Yağmursuyu ve kanalizasyon hatlarında mini kepçe ile hassas kanal kazısı ve geri dolgu hizmeti.",
     detailParagraphs: [
-      "Kanal çalışmalarında dar sokak, bahçe geçişi ve mevcut altyapı hatlarına yakınlık hassas operasyon gerektirir. Mini ekskavatör filomuzla açık kanal kazısı, rögar ve baca açımı, boru döşeme desteği ve geri dolgu işlemlerini yürütüyoruz.",
-      "Belediye yağmursuyu ve kanalizasyon projelerinde alt yüklenici olarak; site içi altyapı işlerinde doğrudan müteahhitlerle çalışıyoruz. Mevcut hatlara zarar vermeden, proje çizimlerine sadık kalarak ilerliyoruz.",
-      "Günlük kazı metrajı ve saha fotoğrafları ile şeffaf raporlama sunuyoruz.",
+      "Kanal çalışması; açık kanal kazısı, rögar ve baca açımı, boru döşeme desteği ve geri dolgudur. Dar sokak ve bahçe geçişlerinde mini ekskavatör kullanılır. Filoda Kobelco mini ekskavatörler yer alır.",
+      "Denizli mahalle içi hatlar, site içi altyapı ve belediye yağmursuyu işlerinde kanal kazısı yapılır. Mevcut hatlara zarar vermeden, proje çizimine göre ilerlenir.",
+      "Teklif için kanal uzunluğu, derinlik ve saha adresini paylaşın. Form, 0258 377 80 80 veya WhatsApp ile keşif istenebilir. Günlük metraj yazılı takip edilir.",
     ],
     trustPoints: [
       "Mini ekskavatör ile dar alan kanal kazısı",
@@ -198,9 +198,9 @@ export const services: Service[] = [
     fullDescription:
       "Hafriyat ve yıkım sahalarında toz bastırma, sulama ve geçici su temini için günlük tanker sevkiyatı.",
     detailParagraphs: [
-      "Kuru hafriyat ve yıkım sahalarında toz kontrolü hem iş güvenliği hem de çevresel sorumluluk açısından zorunludur. Su tankeri hizmetimizle saha sulama, toz bastırma ve geçici su temini sağlıyoruz.",
-      "Kepçe çalışması sırasında zemin nemlendirme, yıkım sonrası enkaz alanı sulama ve inşaat sahası geçici su ihtiyacı için Denizli ve çevre ilçelere günlük sevkiyat yapıyoruz.",
-      "Hafriyat operasyonunuzla aynı takvimde tanker sevkiyatı planlayarak saha bekleme süresini kısaltıyoruz.",
+      "Su tankeri hizmeti; kuru hafriyat ve yıkım sahasında toz bastırma, zemin nemlendirme ve geçici su teminidir. Kepçe çalışmasıyla aynı takvimde planlanabilir.",
+      "Sevkiyat Denizli ve çevre ilçelerdeki şantiyelere yapılır. Yıkım sonrası enkaz alanı sulaması ve saha içi geçici su ihtiyacı için günlük plan çıkarılır.",
+      "Teklif için saha adresi, ihtiyaç süresi ve günlük sefer beklentisini iletin. İletişim formu, telefon veya WhatsApp yeterlidir. Tanker planı yazılı olarak netleştirilir.",
     ],
     trustPoints: [
       "Hafriyat sahası toz bastırma uzmanlığı",
@@ -220,9 +220,9 @@ export const services: Service[] = [
     fullDescription:
       "Toprak ve moloz taşımacılığında tonaj planlaması, günlük sefer raporu ve belgeli lojistik yönetimi.",
     detailParagraphs: [
-      "Hafriyat sahasından çıkan toprağın ve yıkım enkazının taşınması lojistik disiplin gerektirir. Ekskavatör ile yükleme, damperli kamyon filomuzla taşıma ve varış noktası koordinasyonunu proje bazlı planlıyoruz.",
-      "Günlük sefer sayısı, tonaj raporu ve saat bazlı operasyon takibi ile işvereninize şeffaf veri sunuyoruz. Gece hafriyat ve taşıma imkânı ile proje takviminize uyum sağlıyoruz.",
-      "Toprak ve moloz ayrımı yapılarak mevzuata uygun bertaraf veya dolgu sahalarına yönlendirme gerçekleştirilir.",
+      "Toprak ve moloz taşıma; kazıdan çıkan hafriyat toprağı ile yıkım enkazının sahadan alınmasıdır. Yükleme ekskavatörle, nakliye damperle yapılır. Toprak ve moloz ayrı yönlendirilir.",
+      "Taşıma Denizli şantiyelerinden dolgu veya bertaraf noktalarına planlanır. Mesafe, tonaj ve günlük sefer sayısı keşifte hesaplanır. Gece taşıma, proje takvimine göre değerlendirilir.",
+      "Teklif için yükleme adresi, varış noktası ve yaklaşık miktarı paylaşın. Form, telefon veya WhatsApp ile keşif talep edin. Sefer ve tonaj planı yazılı teklifte yer alır.",
     ],
     trustPoints: [
       "Proje bazlı tonaj ve sefer planlaması",

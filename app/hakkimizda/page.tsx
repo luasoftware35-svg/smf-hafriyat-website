@@ -8,16 +8,16 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { ImageMarquee } from "@/components/sections/ImageMarquee";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/seo/metadata";
-import { localSeo, pageSeoDescription } from "@/lib/seo/local";
+import { pageSeo } from "@/lib/seo/pages";
 import { brand } from "@/lib/constants/brand";
 import { siteImages } from "@/lib/constants/images";
 
 export const metadata = createPageMetadata({
-  title: "Denizli Hafriyat Firması — Hakkımızda",
-  description: pageSeoDescription(brand.pages.about.description),
+  title: pageSeo.about.title,
+  description: pageSeo.about.description,
   path: "/hakkimizda",
   image: siteImages.about,
-  keywords: ["denizli hafriyat firması", "smf hafriyat denizli", ...localSeo.defaultKeywords],
+  keywords: ["denizli hafriyat firması", "smf hafriyat denizli", "smf yıkım hafriyat"],
 });
 
 export default function AboutPage() {

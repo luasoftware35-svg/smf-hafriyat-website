@@ -73,7 +73,7 @@ export const projects: Project[] = [
     title: "Çamlık Depo Yıkımı",
     category: "yikim",
     description:
-      "10.000 m² kapalı depo alanının dozer ve ekskavatör ile kontrollü yıkımı; enkaz kaldırma çevredeki tesislere dokunulmadan tamamlandı.",
+      "10.000 m² kapalı depo alanının ekskavatör ile kontrollü yıkımı; enkaz kaldırma çevredeki tesislere dokunulmadan tamamlandı.",
     location: "Çamlık, Denizli",
     completedDate: "2024-12",
     beforeImage: "/images/hafriyat/haf-003.jpg",
